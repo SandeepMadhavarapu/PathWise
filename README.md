@@ -1,4 +1,17 @@
-![PathWise project overview](docs/project-banner.svg)
+![PathWise system flow](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/field/system3.gif)
+
+<details>
+<summary>Engineering X-ray · Architecture, trade-offs and tests</summary>
+
+One change in a student timeline can affect several decisions. The project runs the same facts through eleven rule engines and shows the supporting rules.
+
+**Design decision** — Missing evidence can look like a negative decision. The engines preserve an explicit unknown when a jurisdiction or required fact is unsupported.
+
+**Evidence** — The verification table records 456 assertions across six suites. Jurisdiction coverage varies. [Verification table](README.md#verification)
+
+**Try it** — Compare a supported case with a missing-jurisdiction fixture. Confirm the second result stays unresolved. [Setup and test commands](ENGINEERING.md#reproduce-a-check) · [Static system diagram](docs/project-banner.svg)
+
+</details>
 
 [Rule engines](pathwise-app/lib/engines) · [Engineering guide](ENGINEERING.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
 
