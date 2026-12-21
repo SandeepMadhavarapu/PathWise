@@ -1,3 +1,7 @@
+![PathWise project overview](docs/project-banner.svg)
+
+[Rule engines](pathwise-app/lib/engines) · [Engineering guide](ENGINEERING.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 # PathWise
 
 **An international student's future is decided by three offices that never speak to each other — the
