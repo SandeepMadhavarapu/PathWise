@@ -11,6 +11,8 @@ flowchart LR
  A["Dated rule packs"] --> B["Rule engines"] --> C["Cited result"]
 ```
 
+PathWise can return “Unable to verify” for missing evidence or unsupported rules. Its deterministic engines rely on dated rule packs, so results depend on the jurisdiction and coverage.
+
 ## Evidence and scope
 
 The verification table records 456 assertions across six suites. Coverage varies by jurisdiction. This is a project snapshot. Use the repository’s Actions history for recent automated checks.
