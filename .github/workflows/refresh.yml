@@ -20,7 +20,7 @@ jobs:
       - run: |
           cd pathwise-app
           npm audit --json > /tmp/before.json || test "$?" = 1
-          npm pkg set dependencies.next='^15.5.0' devDependencies.eslint-config-next='^15.5.0'
+          npm pkg set dependencies.next='^15.5.0' devDependencies.eslint-config-next='^15.5.0' overrides.next.postcss='^8.5.23'
           npm install --package-lock-only --ignore-scripts
           npm audit fix --package-lock-only --ignore-scripts || test "$?" = 1
           npm audit --json > /tmp/after.json || test "$?" = 1
