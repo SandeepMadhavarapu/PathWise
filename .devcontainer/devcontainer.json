@@ -1,0 +1,12 @@
+{
+  "name": "PathWise · Reproduction",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
+  "postCreateCommand": "(cd pathwise-app && npm ci)",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "ENGINEERING.md"
+      ]
+    }
+  }
+}
