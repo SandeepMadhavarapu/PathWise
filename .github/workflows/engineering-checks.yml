@@ -1,0 +1,20 @@
+name: PathWise tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - working-directory: pathwise-app
+        run: |
+          npm ci
+          npm test
+          npm run typecheck
