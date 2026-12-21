@@ -1,4 +1,6 @@
-![PathWise system flow](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/field/system3.gif)
+[![Keep jurisdiction evidence explicit · animated illustration](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/covers/4.gif)](engineering/decisions/01.md)
+
+[**Engineering challenge**](engineering/decisions/01.md) · [View data](engineering/results.csv) · [Inspect code](https://github.com/SandeepMadhavarapu/PathWise/blob/750609ad289b9b6c1d80ba7d389d5305fa798cbb/pathwise-app/lib/engines/jurisdiction.ts#L83-L98) · [Run checks](engineering/decisions/01.md#reproduce)
 
 [**Live demo**](https://path-wise-amber.vercel.app/) · [Inspect architecture](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/os/#engineer/3) · [Reproduce results](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/os/#engineer/3/run) · [Try an edge case](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/os/#play/3)
 

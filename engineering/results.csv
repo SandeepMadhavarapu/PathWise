@@ -1,0 +1,7 @@
+gate,measurement,value
+tests,assertions,456
+tests,suites,6
+tests,failures,0
+build,static_routes,17
+source_check,citations_resolved,55
+source_check,dead_links,0
