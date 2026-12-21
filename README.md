@@ -1,5 +1,7 @@
 ![PathWise system flow](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/field/system3.gif)
 
+[**Live demo**](https://path-wise-amber.vercel.app/) · [Inspect architecture](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/os/#engineer/3) · [Reproduce results](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/os/#engineer/3/run) · [Try an edge case](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/os/#play/3)
+
 <details>
 <summary>Engineering X-ray · Architecture, trade-offs and tests</summary>
 
