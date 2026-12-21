@@ -22,7 +22,9 @@ The verification table records 456 assertions across six suites. Coverage varies
 Start in the repository root after completing the README setup. Run npm ci inside pathwise-app first.
 
 ```sh
-cd pathwise-app\nnpm test\nnpm run typecheck
+cd pathwise-app
+npm test
+npm run typecheck
 ```
 
 Add boundary fixtures for supported and unsupported jurisdictions. Check dates and citations. Change runtime packs in pathwise-app, not archived snapshots.
