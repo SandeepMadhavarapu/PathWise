@@ -19,13 +19,16 @@ The verification table records 456 assertions across six suites. Coverage varies
 
 ## Reproduce a check
 
-Start in the repository root after completing the README setup. Run npm ci inside pathwise-app first.
+[Configure a Codespace](https://codespaces.new/SandeepMadhavarapu/PathWise) · [Clean runner logs](https://github.com/SandeepMadhavarapu/SandeepMadhavarapu/actions/workflows/reproduce.yml)
+
+From the repository root, use Node 24 and a Bash shell. Codespaces runs the installation line during setup. Check your account quota before starting a workspace.
 
 ```sh
-cd pathwise-app
-npm test
-npm run typecheck
+(cd pathwise-app && npm ci)
+cd pathwise-app && npm test && npm run typecheck
 ```
+
+The test command runs the rule fixtures and type checker from the app directory.
 
 Add boundary fixtures for supported and unsupported jurisdictions. Check dates and citations. Change runtime packs in pathwise-app, not archived snapshots.
 
